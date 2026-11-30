@@ -1,6 +1,6 @@
 # The Spatial Correlation between Optical Colour and Hα Emission in M33
 
-**ETH Zurich – InGroup Project: Astro Telescope, 2026**
+**ETH Zürich – InGroup Project: Astro Telescope, 2026**
 
 ## Project Overview
 
@@ -149,4 +149,4 @@ The notebooks have been adapted for portability by replacing computer-specific f
 
 Chandra Siegenthaler
 
-ETH Zurich – InGroup Project: Astro Telescope, 2026
+ETH Zürich – InGroup Project: Astro Telescope, 2026
