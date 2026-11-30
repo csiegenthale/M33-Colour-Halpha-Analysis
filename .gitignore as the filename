@@ -1,0 +1,35 @@
+# Astronomical data files
+*.fits
+*.fit
+*.fts
+*.fits.gz
+
+# Local data directories
+Data Reduction/
+Chandra/
+Photometric Calibration/
+Comparison/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Local Python environments
+.venv/
+venv/
+.env
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE configuration files
+.vscode/
+.idea/
