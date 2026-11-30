@@ -105,22 +105,25 @@ All subsequent input and output paths are constructed relative to this directory
 
 ### 2. Set up the Python environment
 
-The analysis was performed using Python and Jupyter Notebook in an Anaconda environment.
+The analysis was performed using Python 3.11 and Jupyter 
+Notebook in an Anaconda environment.
 
-The main Python packages used include:
+The required Python packages and their versions are 
+specified in `environment.yml`.
 
-- NumPy
-- SciPy
-- Matplotlib
-- Astropy
-- Photutils
-- Astroalign
-- Astro-SCRAPPY
-- Pandas
-- VorBin
-- Scikit-image
-- Requests
-- tqdm
+To recreate the environment, execute the following commands 
+in a terminal from the repository directory:
+
+```bash
+conda env create -f environment.yml
+conda activate astro
+```
+
+To launch Jupyter Notebook, execute:
+
+```bash
+jupyter notebook
+```
 
 ### 3. Execute the notebooks
 
