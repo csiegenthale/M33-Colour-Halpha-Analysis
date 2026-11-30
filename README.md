@@ -71,7 +71,9 @@ IPA ASTRO Telescope/
 │   ├── cleaned/
 │   ├── cosmic_masks/
 │   │   ├── 20261012/
-│   │   └── 20261022/
+│   │   │   ├── bad_pixel_mask.fits
+│   │   │   └── Individual cosmic-ray masks
+│   │   └── 20261022_*_cosmic_mask.fits
 │   ├── Error_Propagation_20261012/
 │   │   └── cleaned_science/
 │   ├── Stacked Images/
